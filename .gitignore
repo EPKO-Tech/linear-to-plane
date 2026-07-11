@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+*.log
+
+# Migration resume/state file (contains internal IDs)
+.linear-plane-migration.json
+migration.config.json
+
+.DS_Store

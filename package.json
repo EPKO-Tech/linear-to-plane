@@ -1,0 +1,40 @@
+{
+  "name": "linear-to-plane",
+  "version": "0.1.0",
+  "description": "Migrate issues from Linear to a self-hosted Plane instance — projects, states, labels, comments, sub-issues, assignees, and epics/sprints/milestones mapped to Plane Modules & Cycles.",
+  "type": "commonjs",
+  "scripts": {
+    "migrate": "tsx src/migrate.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "author": "EPKO Sp. z o.o. (https://epko.tech)",
+  "homepage": "https://github.com/EPKO-Tech/linear-to-plane#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EPKO-Tech/linear-to-plane.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EPKO-Tech/linear-to-plane/issues"
+  },
+  "keywords": [
+    "linear",
+    "plane",
+    "migration",
+    "import",
+    "project-management",
+    "self-hosted",
+    "issue-tracker"
+  ],
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "marked": "^12.0.0",
+    "sanitize-html": "^2.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/sanitize-html": "^2.13.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "throttleMs": 1250,
+  "noProjectName": "General",
+
+  "stateMap": {
+    "Backlog": "Backlog",
+    "Todo": "Todo",
+    "In Progress": "In Progress",
+    "In Review": "In Review",
+    "Done": "Done",
+    "Canceled": "Cancelled",
+    "Duplicate": "Cancelled"
+  },
+  "fallbackState": "Backlog",
+  "duplicateLabel": "duplicate",
+
+  "customStates": [
+    { "name": "In Review", "group": "started", "color": "#F59E0B" }
+  ],
+
+  "priorityMap": {
+    "0": "none",
+    "1": "urgent",
+    "2": "high",
+    "3": "medium",
+    "4": "low"
+  },
+
+  "labelColors": {
+    "Feature": "#BB87FC",
+    "Bug": "#EB5757",
+    "Improvement": "#4EA7FC",
+    "duplicate": "#94A3B8"
+  },
+  "defaultLabelColor": "#8B8D98",
+
+  "containers": {
+    "modulePrefixes": ["epic:", "phase:"],
+    "cyclePrefixes": ["sprint:"]
+  },
+
+  "footer": true
+}
