@@ -135,7 +135,7 @@ These are baked into the tool, but worth knowing:
 
 ## Status
 
-`v0.1` — used for a real production migration. The core (issues, comments, sub-issues, modules, cycles, resume) is solid; edge cases in other workspaces may surface. Issues and PRs welcome.
+`v0.1` — used for a real production migration. The core (issues, comments, sub-issues, modules, cycles, resume) is solid; edge cases in other workspaces may surface. This repository is archived and no longer maintained, so it doesn't take issues or pull requests. Fork it if you need changes.
 
 ## Disclaimer
 
@@ -147,4 +147,4 @@ Provided **as-is** (MIT). It writes to your Plane instance. **Back up your Plane
 
 ---
 
-Built by **[EPKO](https://epko.tech)** — a software house specializing in EU-regulation-compliant IT (WCAG/EAA, NIS2, GDPR, AI Act) and self-hosted, data-sovereign infrastructure. Migrating off SaaS onto your own servers? [Talk to us](https://epko.tech).
+Built by **[EPKO](https://epko.tech/en)**. We build custom software, automations and AI assistants for companies, and stay with them after launch. We run our own products in production, so we know what happens to a system in its second and third year. Migrating off SaaS onto your own servers? [Talk to us](https://epko.tech/en/contact).
